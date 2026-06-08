@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+    overflow-x:hidden;
+}
+
+.cover{
+    width:100vw;
+    height:100vh;
+    position:relative;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),
+    url("back1.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+
+.subtitle,
+.title,
+.date,
+.cover button{
+    position:relative;
+    z-index:2;
+    color:white;
+}
+
+.title{
+    font-size:clamp(3rem,10vw,6rem);
+    margin:10px 0;
+     font-family: 'Allura', cursive;
+}
+
+.date{
+    margin-bottom:25px;
+    font-size:clamp(1.5rem, 5vw, 3rem);
+     font-family: 'Allura', cursive;
+}
+
+.cover button{
+    border:none;
+    border-radius:50px;
+    padding:15px 35px;
+    background:#c79ad9;
+    color:white;
+    cursor:pointer;
+}
+.subtitle{
+    font-size:clamp(1.5rem, 5vw, 3rem);
+    margin-bottom:15px;
+     font-family: 'Allura', cursive;
+}
+
+    </style>
+</head>
+<body>
+    <section class="cover">
+
+
+    <p class="subtitle">The Wedding Of</p>
+
+    <h1 class="title">
+        Widya & Rikat
+    </h1>
+
+    <p class="date">
+        13 Juni 2026
+    </p>
+<button onclick="window.location.href='testing.html'">
+    Buka Undangan
+</button>
+
+</section>
+</body>
+</html>
